@@ -50,7 +50,7 @@ li.low { border-left-color:#2ed573; }
 <div class="sub" id="count"></div>
 </div>
 <script>
-const API = "https://task-manager-project-g54b0.onrender.com/api/tasks";
+const API = "https://task-manager-project-2-mp4m.onrender.com/api/tasks";
 let filter = 'all';
 let allTasks = [];
 function setFilter(f){ filter=f; document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active')); document.getElementById('f-'+(f==='all'?'all':f==='pending'?'pending':'done')).classList.add('active'); render(); }
